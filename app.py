@@ -23,6 +23,9 @@ model = genai.GenerativeModel("gemini-2.5-flash")
 st.title("🐟 AquaFlow AI")
 st.subheader("Aquaculture Intelligence Platform")
 
+st.caption(
+    "Built by Okafor Chukwuka Anslem | Data Analyst | AI & Aquaculture Innovator"
+)
 # =========================
 # LOAD DATA FROM SUPABASE
 # =========================
